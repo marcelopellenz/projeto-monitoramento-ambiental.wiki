@@ -3,3 +3,5 @@ A topologia escolhida da rede gateway-nós é proposta como uma árvore usando t
 ![Arquitetura da Rede](https://www.dropbox.com/s/aa78chclvitsoxc/figura_1_github.jpg?dl=0)
 
 ![](https://www.dropbox.com/s/aa78chclvitsoxc/figura_1_github.jpg?dl=0)
+
+![](https://dl.dropboxusercontent.com/s/aa78chclvitsoxc/figura_1_github.jpg?dl=0)
